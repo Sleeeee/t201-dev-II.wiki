@@ -9,3 +9,6 @@ Pour se connecter au serveur en localhost, il suffit d'exécuter un `netcat` sur
 - `[message]` : envoyer un message à tous les utilisateurs (sauf lui-même)
 - `/alias [username]` : définir ou changer son nom d'utilisateur
 - `/whisper [username] [message]` : envoyer un message privé à l'utilisateur ciblé
+
+## Présentation vidéo
+Vous pouvez regarder [cette vidéo](https://ephec-my.sharepoint.com/:v:/g/personal/he202394_students_ephec_be/EScPJE0Cmt5IvjWlagauXB8Bc9nt9w5hJV7cACcJb0SHnQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LU1rBh) pour obtenir un aperçu du fonctionnement de l'application.
